@@ -1,9 +1,7 @@
 Welcome to the benj.css wiki!
 ## About ##
-Benj.css is a project designed to make web design easy and 
-intuitive. By simplifying the HTML and making you the developer
-have more time not getting annoyed at CSS. This project is constanty expanding, and there is always room for new idea.
+Benj.css is a project I created in my spare time, it's my solution to a problem I had while playing arouond in html, as I didn't have time to create custom CSS buttons every time.
 
-## Credit ##
+## Usage ##
 
-When using benj.CSS, please give credit on your website, no matter how big.
+Feel free to use it in your website/solution, but give credit.
